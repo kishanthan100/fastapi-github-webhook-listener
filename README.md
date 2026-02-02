@@ -36,7 +36,7 @@ FastAPI Webhook Service
 1. Backend API	 -> FastAPI (Python)
 2. Webhook Source -> GitHub Webhooks
 3. Tunneling -> ngrok
-4.Storage ->	JSON (extensible to DB)
+4. Storage ->	JSON (extensible to DB)
 5. Frontend ->	HTML + Jinja2
 6. Runtime	Uvicorn
 
@@ -61,7 +61,7 @@ FastAPI Webhook Service
 
 2️⃣ Install Dependencies
 
-- ``pip install fastapi uvicorn python-dateutil``
+- ``pip install requirements.txt``
 
 3️⃣ Start FastAPI Server
 
